@@ -1,0 +1,43 @@
+{
+  "roles": [
+    {"name": "Admin", "color": "#e74c3c", "hoist": true, "permissions": ["administrator"]},
+    {"name": "Moderator", "color": "#3498db", "hoist": true, "permissions": ["kick_members", "ban_members", "manage_messages", "moderate_members"]},
+    {"name": "Member", "color": "#2ecc71", "hoist": false, "permissions": []}
+  ],
+  "categories": [
+    {
+      "name": "INFO",
+      "channels": [
+        {"name": "welcome", "topic": "Start here", "read_only": true},
+        {"name": "rules", "topic": "Server rules", "read_only": true},
+        {"name": "announcements", "topic": "News and updates", "read_only": true}
+      ]
+    },
+    {
+      "name": "GENERAL",
+      "channels": [
+        {"name": "general", "topic": "Chat about anything"},
+        {"name": "memes"},
+        {"name": "media"},
+        {"name": "bot-commands"}
+      ]
+    },
+    {
+      "name": "VOICE",
+      "channels": [
+        {"name": "Lounge", "type": "voice"},
+        {"name": "Chill", "type": "voice"},
+        {"name": "AFK", "type": "voice"}
+      ]
+    },
+    {
+      "name": "STAFF",
+      "private_to": ["Admin", "Moderator"],
+      "channels": [
+        {"name": "staff-chat"},
+        {"name": "mod-log"},
+        {"name": "Staff Voice", "type": "voice"}
+      ]
+    }
+  ]
+}
