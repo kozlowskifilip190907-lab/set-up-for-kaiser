@@ -1,0 +1,245 @@
+{
+  "roles": [
+    {"name": "Owner", "color": "#010101", "hoist": true, "permissions": ["administrator"]},
+    {"name": "Manager", "color": "#ffffff", "hoist": true, "permissions": ["manage_guild", "manage_roles", "manage_channels", "manage_webhooks", "manage_events", "manage_nicknames", "view_audit_log", "mention_everyone", "kick_members", "ban_members", "manage_messages", "manage_threads", "moderate_members", "mute_members", "deafen_members", "move_members"]},
+    {"name": "Assistant Manager", "color": "#8795a8", "hoist": true, "permissions": ["manage_roles", "manage_channels", "manage_events", "manage_nicknames", "view_audit_log", "mention_everyone", "kick_members", "ban_members", "manage_messages", "manage_threads", "moderate_members", "mute_members", "deafen_members", "move_members"]},
+    {"name": "Lead Developer", "color": "#f9a8d4", "hoist": true, "permissions": ["manage_channels", "manage_webhooks", "view_audit_log", "manage_threads"]},
+    {"name": "Head Of Support", "color": "#d6245a", "hoist": true, "permissions": ["manage_messages", "manage_threads", "manage_nicknames", "kick_members", "moderate_members", "view_audit_log"]},
+    {"name": "Administrator", "color": "#c0c0c8", "hoist": true, "permissions": ["administrator"]},
+    {"name": "Developer", "color": "#1fef2a", "hoist": true, "permissions": ["manage_webhooks"]},
+    {"name": "Content Manager", "color": "#ffffff", "hoist": true, "permissions": ["manage_messages", "manage_events", "mention_everyone", "embed_links", "attach_files"]},
+    {"name": "QH Manager", "color": "#5a5a2a", "hoist": true, "permissions": ["manage_messages", "manage_threads", "moderate_members", "manage_nicknames"]},
+    {"name": "Staff Supervisor", "color": "#5c0a14", "hoist": true, "permissions": ["kick_members", "ban_members", "manage_messages", "manage_threads", "moderate_members", "manage_nicknames", "view_audit_log"]},
+    {"name": "Tester Management", "color": "#c03040", "hoist": true, "permissions": ["manage_messages", "manage_threads", "moderate_members", "manage_nicknames"]},
+    {"name": "Support Supervisor", "color": "#ffffff", "hoist": true, "permissions": ["manage_messages", "manage_threads", "moderate_members", "manage_nicknames"]},
+    {"name": "--------------------", "color": "#c0c0c8", "hoist": false, "permissions": []},
+    {"name": "Bots", "color": "#c0c0c8", "hoist": false, "permissions": []},
+    {"name": "--------------------", "color": "#c0c0c8", "hoist": false, "permissions": []},
+    {"name": "Staff Test Role", "color": "#0a0a50", "hoist": false, "permissions": []},
+    {"name": "Senior Moderator", "color": "#fde8c8", "hoist": true, "permissions": ["kick_members", "ban_members", "manage_messages", "manage_threads", "moderate_members", "manage_nicknames", "view_audit_log", "mute_members", "deafen_members", "move_members"]},
+    {"name": "Moderator", "color": "#e0c890", "hoist": true, "permissions": ["kick_members", "manage_messages", "manage_threads", "moderate_members", "manage_nicknames", "mute_members", "move_members"]},
+    {"name": "Junior Moderator", "color": "#ffffff", "hoist": true, "permissions": ["manage_messages", "moderate_members"]},
+    {"name": "Staff", "color": "#1a1a1a", "hoist": true, "permissions": []},
+    {"name": "International Staff", "color": "#ffffff", "hoist": false, "permissions": []},
+    {"name": "Turkish Moderation", "color": "#b04a10", "hoist": false, "permissions": ["manage_messages", "moderate_members"]},
+    {"name": "Italian Moderation", "color": "#7a2040", "hoist": false, "permissions": ["manage_messages", "moderate_members"]},
+    {"name": "Russian Moderation", "color": "#2e9e50", "hoist": false, "permissions": ["manage_messages", "moderate_members"]},
+    {"name": "French Moderation", "color": "#2060a0", "hoist": false, "permissions": ["manage_messages", "moderate_members"]},
+    {"name": "Spanish Moderation", "color": "#f05040", "hoist": false, "permissions": ["manage_messages", "moderate_members"]},
+    {"name": "Portuguese Moderation", "color": "#30c060", "hoist": false, "permissions": ["manage_messages", "moderate_members"]},
+    {"name": "German Moderation", "color": "#9040b0", "hoist": false, "permissions": ["manage_messages", "moderate_members"]},
+    {"name": "Arabic Moderation", "color": "#f0c020", "hoist": false, "permissions": ["manage_messages", "moderate_members"]},
+    {"name": "--------------------", "color": "#c0c0c8", "hoist": false, "permissions": []},
+    {"name": "Senior Support", "color": "#10a0a0", "hoist": true, "permissions": ["manage_messages", "manage_threads", "moderate_members"]},
+    {"name": "Support Staff", "color": "#ffffff", "hoist": true, "permissions": ["manage_messages", "manage_threads"]},
+    {"name": "Ticket Staff", "color": "#f06c6c", "hoist": true, "permissions": ["manage_threads"]},
+    {"name": "Support Team", "color": "#ffffff", "hoist": false, "permissions": []},
+    {"name": "--------------------", "color": "#c0c0c8", "hoist": false, "permissions": []},
+    {"name": "QH Test Role", "color": "#8a5a1a", "hoist": false, "permissions": []},
+    {"name": "Lead Helper", "color": "#a01830", "hoist": true, "permissions": ["manage_messages", "manage_threads", "moderate_members"]},
+    {"name": "Question Helper", "color": "#a01830", "hoist": true, "permissions": ["manage_threads"]},
+    {"name": "Content Creator", "color": "#ff0000", "hoist": true, "permissions": ["embed_links", "attach_files", "use_external_emojis"]},
+    {"name": "Tester Blacklist", "color": "#c0c0c8", "hoist": false, "permissions": []},
+    {"name": "Lead Tester", "color": "#1a1a20", "hoist": true, "permissions": []},
+    {"name": "Senior Tester", "color": "#5a3ac0", "hoist": true, "permissions": []},
+    {"name": "Balancing Team", "color": "#e01860", "hoist": true, "permissions": []},
+    {"name": "Concept Team", "color": "#3a0a80", "hoist": true, "permissions": []},
+    {"name": "Tester", "color": "#4ab8f0", "hoist": true, "permissions": []},
+    {"name": "Early Access", "color": "#a060f0", "hoist": false, "permissions": []},
+    {"name": "--------------------", "color": "#c0c0c8", "hoist": false, "permissions": []},
+    {"name": "Muted", "color": "#808080", "hoist": false, "permissions": [], "deny": ["send_messages", "send_messages_in_threads", "create_public_threads", "create_private_threads", "add_reactions", "speak"]},
+    {"name": "Giveaway Host", "color": "#e0c8a0", "hoist": true, "permissions": []},
+    {"name": "Stand User", "color": "#a8c8ff", "hoist": false, "permissions": []},
+    {"name": "Artist", "color": "#7a5a9a", "hoist": true, "permissions": ["embed_links", "attach_files"]},
+    {"name": "Level 100", "color": "#ff4d6d", "hoist": true, "permissions": []},
+    {"name": "Level 90", "color": "#ff7096", "hoist": true, "permissions": []},
+    {"name": "Level 80", "color": "#e5383b", "hoist": true, "permissions": []},
+    {"name": "Level 70", "color": "#f4723a", "hoist": true, "permissions": []},
+    {"name": "Level 60", "color": "#ffd166", "hoist": true, "permissions": []},
+    {"name": "Level 50", "color": "#f4c542", "hoist": true, "permissions": []},
+    {"name": "Level 40", "color": "#f4a261", "hoist": true, "permissions": []},
+    {"name": "Level 30", "color": "#e76f51", "hoist": true, "permissions": []},
+    {"name": "Level 20", "color": "#9b5de5", "hoist": true, "permissions": []},
+    {"name": "Level 10", "color": "#4cc9f0", "hoist": true, "permissions": []},
+    {"name": "Level 5", "color": "#b8c0cc", "hoist": true, "permissions": []},
+    {"name": "Slowmode Bypass", "color": "#c0c0c8", "hoist": false, "permissions": ["bypass_slowmode"]},
+    {"name": "Media Perms", "color": "#c0c0c8", "hoist": false, "permissions": ["embed_links", "attach_files"]},
+    {"name": "Community Announcements", "color": "#c0c0c8", "hoist": false, "permissions": [], "mentionable": true},
+    {"name": "Giveaway Pings", "color": "#c0c0c8", "hoist": false, "permissions": [], "mentionable": true},
+    {"name": "Poll Pings", "color": "#c0c0c8", "hoist": false, "permissions": [], "mentionable": true},
+    {"name": "Video Pings", "color": "#c0c0c8", "hoist": false, "permissions": [], "mentionable": true},
+    {"name": "Code Pings", "color": "#c0c0c8", "hoist": false, "permissions": [], "mentionable": true},
+    {"name": "Sneak Peek Pings", "color": "#c0c0c8", "hoist": false, "permissions": [], "mentionable": true},
+    {"name": "xp blacklist", "color": "#c0c0c8", "hoist": false, "permissions": []},
+    {"name": "Blacklisted Staff", "color": "#8898a8", "hoist": false, "permissions": []},
+    {"name": "Blacklisted QH", "color": "#8898a8", "hoist": false, "permissions": []},
+    {"name": "Strike 2", "color": "#ff0000", "hoist": false, "permissions": []},
+    {"name": "Strike 1", "color": "#ff0000", "hoist": false, "permissions": []},
+    {"name": "Tester Eligible", "color": "#ff0000", "hoist": false, "permissions": []}
+  ],
+  "categories": [
+    {
+      "name": "😊 · Welcome · 😊",
+      "channels": [
+        {"name": "👋・welcome", "read_only": true},
+        {"name": "📜・rules", "read_only": true},
+        {"name": "📋・info", "read_only": true}
+      ]
+    },
+    {
+      "name": "📌 · Important · 📌",
+      "channels": [
+        {"name": "🔔・announcements", "type": "announcement", "read_only": true},
+        {"name": "🏘️・community-announcements", "type": "announcement", "read_only": true},
+        {"name": "👀・sneak-peeks", "type": "announcement", "read_only": true},
+        {"name": "📝・updates", "type": "announcement", "read_only": true},
+        {"name": "🪵・changelog", "read_only": true},
+        {"name": "📋・balance-logs", "read_only": true},
+        {"name": "📊・polls"},
+        {"name": "💻・code-list"}
+      ]
+    },
+    {
+      "name": "Information | 📰",
+      "channels": [
+        {"name": "🎥・videos"},
+        {"name": "💎・notifications"},
+        {"name": "❓・common-questions"},
+        {"name": "📘・staff-applications"}
+      ]
+    },
+    {
+      "name": "Events | 🎈",
+      "channels": [
+        {"name": "📷・video-contest-submissions"},
+        {"name": "💐・giveaways"}
+      ]
+    },
+    {
+      "name": "General",
+      "channels": [
+        {"name": "💬・general"},
+        {"name": "❓・questions"},
+        {"name": "🎨・creations"},
+        {"name": "🤖・commands"}
+      ]
+    },
+    {
+      "name": "Game Hub | ➕",
+      "channels": [
+        {"name": "💡・suggestions", "type": "forum"},
+        {"name": "🐛・bug-reports", "type": "forum"},
+        {"name": "👥・looking-for-game"}
+      ]
+    },
+    {
+      "name": "Different Languages | 🌐",
+      "channels": [
+        {"name": "🇪🇸・español-general"},
+        {"name": "🇩🇪・deutscher-general"},
+        {"name": "🇷🇺・русский-чат"},
+        {"name": "🇸🇦・عربي-عام"},
+        {"name": "🇮🇹・generale-italiano"}
+      ]
+    },
+    {
+      "name": "Voice Channels | 🔊",
+      "channels": [
+        {"name": "🎧・General", "type": "voice", "user_limit": 20},
+        {"name": "🎧・General 2", "type": "voice", "user_limit": 15},
+        {"name": "🎧・General 3", "type": "voice", "user_limit": 20},
+        {"name": "🎧・International VC", "type": "voice", "user_limit": 19}
+      ]
+    },
+    {
+      "name": "Helpers | 🙋",
+      "private_to": ["Owner", "Administrator", "Manager", "Assistant Manager", "Head Of Support", "QH Manager", "Lead Helper", "Question Helper", "Staff Supervisor"],
+      "writers": ["Manager", "Assistant Manager"],
+      "channels": [
+        {"name": "📣・helper-announcements", "type": "announcement", "read_only": true},
+        {"name": "📗・helper-information", "read_only": true},
+        {"name": "💬・helper-chat"},
+        {"name": "😴・helper-loa"},
+        {"name": "🎧・Helper VC", "type": "voice"}
+      ]
+    },
+    {
+      "name": "Tester | 🧪",
+      "private_to": ["Owner", "Administrator", "Manager", "Assistant Manager", "Tester Management", "Lead Tester", "Senior Tester", "Tester", "Balancing Team", "Concept Team", "Staff Supervisor"],
+      "writers": ["Manager", "Assistant Manager"],
+      "channels": [
+        {"name": "📢・tester-announcements", "type": "announcement", "read_only": true},
+        {"name": "🛠️・tester-changelogs", "read_only": true},
+        {"name": "💬・tester-chat"},
+        {"name": "💡・tester-suggestions", "type": "forum"},
+        {"name": "🐛・tester-bug-reports", "type": "forum"},
+        {"name": "📋・tester-usernames"},
+        {"name": "😴・tester-loa"},
+        {"name": "🧪・Tester VC", "type": "voice"}
+      ]
+    },
+    {
+      "name": "Staff Important | 📢",
+      "private_to": ["Owner", "Administrator", "Manager", "Assistant Manager", "Staff", "International Staff", "Staff Supervisor", "Head Of Support", "Tester Management", "Support Supervisor", "QH Manager", "Senior Moderator", "Moderator", "Junior Moderator", "Senior Support", "Support Staff", "Ticket Staff", "Support Team", "Lead Helper", "Turkish Moderation", "Italian Moderation", "Russian Moderation", "French Moderation", "Spanish Moderation", "Portuguese Moderation", "German Moderation", "Arabic Moderation"],
+      "writers": ["Manager", "Assistant Manager"],
+      "channels": [
+        {"name": "📢・staff-announcements", "type": "announcement", "read_only": true},
+        {"name": "📕・staff-information", "read_only": true}
+      ]
+    },
+    {
+      "name": "Staff Lounge | 🛋️",
+      "private_to": ["Owner", "Administrator", "Manager", "Assistant Manager", "Staff", "International Staff", "Staff Supervisor", "Head Of Support", "Tester Management", "Support Supervisor", "QH Manager", "Senior Moderator", "Moderator", "Junior Moderator", "Senior Support", "Support Staff", "Ticket Staff", "Support Team", "Lead Helper", "Turkish Moderation", "Italian Moderation", "Russian Moderation", "French Moderation", "Spanish Moderation", "Portuguese Moderation", "German Moderation", "Arabic Moderation"],
+      "channels": [
+        {"name": "💬・senior-chat", "private_to": ["Owner", "Administrator", "Manager", "Assistant Manager", "Staff Supervisor", "Head Of Support", "Tester Management", "Support Supervisor", "QH Manager", "Senior Moderator", "Senior Support"]},
+        {"name": "💬・staff-chat"},
+        {"name": "💬・int-staff-chat", "private_to": ["Owner", "Administrator", "Manager", "Assistant Manager", "International Staff", "Staff Supervisor", "Head Of Support", "Turkish Moderation", "Italian Moderation", "Russian Moderation", "French Moderation", "Spanish Moderation", "Portuguese Moderation", "German Moderation", "Arabic Moderation"]},
+        {"name": "😴・staff-loa"},
+        {"name": "📄・staff-usernames"},
+        {"name": "💡・staff-suggestions", "type": "forum"},
+        {"name": "🔒・Staff VC", "type": "voice"}
+      ]
+    },
+    {
+      "name": "Staff Work | 🛠️",
+      "private_to": ["Owner", "Administrator", "Manager", "Assistant Manager", "Staff", "International Staff", "Staff Supervisor", "Head Of Support", "Tester Management", "Support Supervisor", "QH Manager", "Senior Moderator", "Moderator", "Junior Moderator", "Senior Support", "Support Staff", "Ticket Staff", "Support Team", "Lead Helper", "Turkish Moderation", "Italian Moderation", "Russian Moderation", "French Moderation", "Spanish Moderation", "Portuguese Moderation", "German Moderation", "Arabic Moderation"],
+      "channels": [
+        {"name": "🤖・staff-commands"},
+        {"name": "🔎・punishment-proof"},
+        {"name": "🔎・ban-proof"},
+        {"name": "📋・ban-appeals"}
+      ]
+    },
+    {
+      "name": "Admin | 👑",
+      "private_to": ["Owner", "Administrator", "Manager", "Assistant Manager"],
+      "channels": [
+        {"name": "💬・admin-chat"},
+        {"name": "🤖・admin-commands"},
+        {"name": "⚠️・strike-logging"},
+        {"name": "🔑・admin-only"}
+      ]
+    },
+    {
+      "name": "Logs | 📜",
+      "private_to": ["Owner", "Administrator", "Manager", "Assistant Manager", "Staff Supervisor"],
+      "channels": [
+        {"name": "🚨・automod-logs", "read_only": true},
+        {"name": "📁・moderation-logs", "read_only": true},
+        {"name": "💬・messages-logs", "read_only": true},
+        {"name": "🖼️・image-logs", "read_only": true},
+        {"name": "🔇・timeout-logs", "read_only": true},
+        {"name": "🖥️・server-logs", "read_only": true},
+        {"name": "⌨️・command-logs", "read_only": true},
+        {"name": "🎭・role-logs", "read_only": true},
+        {"name": "🚪・entry-logs", "read_only": true},
+        {"name": "🎙️・voice-logs", "read_only": true},
+        {"name": "🔰・quark-logs", "read_only": true},
+        {"name": "📩・invite-logs", "read_only": true},
+        {"name": "➡️・join-leave-logs", "read_only": true},
+        {"name": "😳・emoji-logs", "read_only": true},
+        {"name": "🍯・honeypot-logs", "read_only": true}
+      ]
+    }
+  ]
+}
